@@ -1,0 +1,9 @@
+# Core dependencies for RAG system
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+tiktoken>=0.5.0
+# Google GenAI - use one of these:
+# google-genai>=0.1.0  # Recommended (new package)
+google-generativeai>=0.3.0  # Deprecated but still works (fallback)
+python-dotenv>=1.0.0
+numpy>=1.24.0
